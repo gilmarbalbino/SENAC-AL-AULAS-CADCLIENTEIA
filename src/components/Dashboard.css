@@ -1,0 +1,137 @@
+.app-header,
+.app-footer {
+  background: var(--brand);
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.app-header button {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 16px;
+}
+
+.app-header button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.card-dash {
+  background: #fff;
+  margin: 16px auto;
+  padding: 16px;
+  border-radius: 12px;
+  max-width: 980px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card-dash h2 {
+  margin: 0 0 12px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card-dash label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+button {
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.secondary {
+  background: var(--muted);
+}
+
+button.small {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+button.warning {
+  background: var(--danger);
+}
+
+.msg {
+  min-height: 18px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--brand);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.toolbar input {
+  max-width: 320px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+tbody tr:hover {
+  background: #fafbfd;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .app-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
